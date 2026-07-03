@@ -84,9 +84,9 @@ A backend-focused **Full Stack Developer** who builds secure, scalable web appli
 
 ## 📊 GitHub Stats
 
-![Jaynesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shingalajaynesh&show_icons=true&theme=tokyonight)
+![Jaynesh's GitHub Stats](https://github-stats-extended.vercel.app/api?username=shingalajaynesh&show_icons=true&theme=tokyonight)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=shingalajaynesh&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shingalajaynesh&layout=compact&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=shingalajaynesh&layout=compact&theme=tokyonight)
 
 ---
 
