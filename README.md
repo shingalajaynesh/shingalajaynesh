@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./banner.svg" alt="Jaynesh Banner" width="100%" />
-</p>
+![Jaynesh Banner](banner.svg)
 
 <p align="center">
   <a href="https://linkedin.com/in/jaynesh-shingala" target="_blank">
@@ -86,13 +84,9 @@ A backend-focused **Full Stack Developer** who builds secure, scalable web appli
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shingalajaynesh&show_icons=true&theme=tokyonight" alt="Jaynesh's GitHub Stats" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shingalajaynesh&theme=tokyonight" alt="GitHub Streak" height="150" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shingalajaynesh&layout=compact&theme=tokyonight" alt="Top Langs" height="150" />
-</p>
+![Jaynesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shingalajaynesh&show_icons=true&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com/?user=shingalajaynesh&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shingalajaynesh&layout=compact&theme=tokyonight)
 
 ---
 
