@@ -1,108 +1,137 @@
-![Jaynesh Banner](banner.svg)
+#
+
+<p align="center">
+  <a href="https://github.com/shingalajaynesh">
+    <img src="banner.svg" alt="Jaynesh Banner" width="100%" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/jaynesh-shingala" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="https://leetcode.com/shingalajaynesh" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
+  &nbsp;
   <a href="mailto:shingala.jaynesh@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Actively%20Building-success?style=flat-square&logo=git&logoColor=white" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Surat,%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Education-B.Tech%20IT%20(8.50%20CGPA)-orange?style=flat-square&logo=degree&logoColor=white" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-A backend-focused **Full Stack Developer** who builds secure, scalable web applications from database to UI.
+A backend-focused **Full Stack Developer** specializing in secure, high-performance web systems. 
 
-- 🔭 Currently building production-grade apps with the **MERN stack**
-- 🏗️ Focused on **RESTful APIs**, **JWT authentication**, and **payment pipeline integrations**
-- 📈 Optimizing data-driven features with indexing and **MongoDB aggregation pipelines**
-- 🧩 Sharpening problem-solving daily — **50+ DSA problems solved** on LeetCode
-- 🎓 **B.Tech in Information Technology**, Sarvajanik College of Engineering & Technology (CGPA: **8.50/10**)
-- 📍 Based in **Surat, Gujarat, India**
+*   🏗️ **Architecture**: Deep focus on robust RESTful APIs, microservices, and security configurations.
+*   📈 **Optimization**: Experienced in database tuning, custom indexing, and complex MongoDB aggregation pipelines.
+*   💳 **Integrations**: Expert in payment gateways (Razorpay, webhook handlers) and role-based access controls (Clerk, JWT).
+*   🧩 **Problem Solver**: Active competitive programmer solving structural and dynamic programming tasks.
 
 ---
 
 ## 💼 Experience
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🚀 Full Stack Developer — <a href="https://filingby.com">Filingby.com</a> (Live Website)</h4>
-      <p><i>April 2026 – June 2026 | Legal & Compliance Platform</i></p>
-      <ul>
-        <li>Engineered role-based dashboards with a custom CMS-style admin interface, letting non-technical staff update frontend assets and removing developer bottlenecks.</li>
-        <li>Architected a single data-driven React component to dynamically render 150+ compliance services, speeding up service rollouts by 50%.</li>
-        <li>Integrated Clerk for authentication and JWT-based authorization alongside Razorpay payment gateways with webhook handlers for secure transactions.</li>
-        <li>Built a real-time communication pipeline using the WhatsApp API, connecting clients directly with CAs and cutting query resolution time.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>💻 Software Development Intern — Asean Infotech</h4>
-      <p><i>Nov 2025 – April 2026 | Ahmedabad, Gujarat</i></p>
-      <ul>
-        <li>Built and shipped secure Node.js REST APIs and Express.js microservices in an 8-engineer Agile team, hitting 100% on-time delivery across 12+ sprints.</li>
-        <li>Reduced core module loading latency by 20% through backend refactoring, async/await optimization, and lazy loading.</li>
-        <li>Built modular, reusable React.js UI components following SOLID principles and MVC design patterns.</li>
-        <li>Led peer code reviews and authored detailed API documentation in Postman.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 🚀 Full Stack Developer
+**[Filingby.com](https://filingby.com)** &bull; *Legal & Compliance Platform*  
+`April 2026 – June 2026` &bull; `Surat, India (Remote)`
+
+- 🛠️ **Role-Based Dashboards**: Engineered a custom CMS-style admin interface, empowering non-technical staff to update assets dynamically and resolving developer bottlenecks.
+- ⚙️ **Dynamic Components**: Architected a data-driven React configuration to render **150+ compliance services** from a single module, speeding up product launches by **50%**.
+- 🔐 **Secure Pipelines**: Integrated **Clerk**, JWT auth, and **Razorpay webhooks** to safely capture transaction states and process payments.
+- 💬 **Real-time Comms**: Connected the WhatsApp API pipeline directly to corporate CAs, cutting response latencies.
+
+---
+
+### 💻 Software Development Intern
+**Asean Infotech** &bull; *IT Solutions Provider*  
+`Nov 2025 – April 2026` &bull; `Ahmedabad, India`
+
+- ⚡ **REST Microservices**: Built and shipped Node.js REST APIs in an Agile team, meeting **100% on-time delivery** over 12+ sprints.
+- 🏎️ **Performance Refactoring**: Reduced core module load latency by **20%** via async/await logic tuning, lazy loading, and code splitting.
+- 🧱 **Reusable UI**: Built modular, SOLID-compliant React.js components following clean MVC principles.
+- 🔍 **Quality Assurance**: Led code reviews and documented over **30+ endpoints** in Postman.
 
 ---
 
 ## 🚀 Featured Project
 
 ### 🌸 Divine Garbh Sanskar — Online Wellness Platform *(Live Website)*
-> **A complete digital course provisioning & expert consultation scheduling platform.**
+> **A scalable, responsive web application managing expert consultation scheduling and automated course provisioning.**
 >
-> `Node.js` &bull; `Express` &bull; `MongoDB` &bull; `React.js` &bull; `Tailwind CSS`
+> `Node.js` &bull; `Express` &bull; `MongoDB` &bull; `React` &bull; `Tailwind CSS`
 
-- **End-to-End Platform**: Handles seamless digital course provisioning and automated expert consultation scheduling.
-- **Core Integration**: Built the API integration layer to manage user enrollment states and automated payment callbacks.
-- **Database Optimization**: Reduced database query latency by **25%** under peak traffic via strategic indexing and schema optimization.
-- **Responsive Design**: Designed a fully responsive UI with complete cross-device compatibility.
+- **Core API Integrations**: Developed key middleware hooks managing payment callbacks and course state transitions.
+- **Database Performance**: Optimized queries and collections with compound indexes, reducing latency by **25%** under heavy traffic.
+- **Cross-Device UX**: Built a fully responsive client dashboard, achieving 100% mobile usability and responsive performance.
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Domain | Tools |
-| :--- | :--- |
-| 🌐 **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| 🧠 **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-0052CC?style=flat-square&logo=api&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white) |
-| 🗄️ **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white) |
-| 📜 **Programming** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| 🧰 **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🌐 Frontend</h4>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/HTML5/CSS3-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧠 Backend & DB</h4>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+    </td>
+    <td width="34%" valign="top">
+      <h4>🧰 Languages & Tools</h4>
+      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <br/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" /> <br/>
+      <img src="https://img.shields.io/badge/Git/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📊 GitHub Stats
 
-![Jaynesh's GitHub Stats](https://github-stats-extended.vercel.app/api?username=shingalajaynesh&show_icons=true&theme=tokyonight)
-![GitHub Streak](https://streak-stats.demolab.com/?user=shingalajaynesh&theme=tokyonight)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=shingalajaynesh&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=shingalajaynesh&show_icons=true&theme=tokyonight" alt="Jaynesh's GitHub Stats" height="150" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com/?user=shingalajaynesh&theme=tokyonight" alt="GitHub Streak" height="150" />
+</p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shingalajaynesh&layout=compact&theme=tokyonight" alt="Top Langs" height="150" />
+</p>
 
 ---
 
 ## 📫 Reach Me
 
 <p align="left">
-  <a href="mailto:shingala.jaynesh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shingala.jaynesh@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="tel:+918320594829">
-    <img src="https://img.shields.io/badge/Phone-+91%2083205%2094829-34D058?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" />
-  </a>
-  <a href="https://linkedin.com/in/jaynesh-shingala" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jaynesh%20Shingala-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/shingalajaynesh" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-shingalajaynesh-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="mailto:shingala.jaynesh@gmail.com"><img src="https://img.shields.io/badge/Email-shingala.jaynesh@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  &nbsp;
+  <a href="tel:+918320594829"><img src="https://img.shields.io/badge/Phone-+91%2083205%2094829-34D058?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" /></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/jaynesh-shingala" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Jaynesh%20Shingala-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/shingalajaynesh" target="_blank"><img src="https://img.shields.io/badge/GitHub-shingalajaynesh-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
