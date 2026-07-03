@@ -64,7 +64,7 @@
 
     <!-- Core Domains -->
     <text x="400" y="200" fill="#94a3b8" font-family="'Inter', -apple-system, sans-serif" font-size="13" font-weight="500" letter-spacing="0.5">
-      MERN Stack &bull; Node.js Backend &bull; Scalable Architectures
+      MERN Stack &#8226; Node.js Backend &#8226; Scalable Architectures
     </text>
   </g>
 
