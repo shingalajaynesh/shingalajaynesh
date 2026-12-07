@@ -30,7 +30,7 @@ Surat, India · [shingala.jaynesh@gmail.com](mailto:shingala.jaynesh@gmail.com) 
 |---|---|---|
 | [Ek Duje Ke Liye](https://www.ekdujekeliye.in) | Registrations, Razorpay payments, signed QR passes, offline gate scanner, WhatsApp support inbox for couples seminars | Next.js, Express, MongoDB, Razorpay, Clerk, Cloudflare R2 |
 | [Divine Garbhsanskar](https://www.thedivinegarbhsanskar.com) | Wellness website, plus a GraphQL API, an admin panel with 2FA and an Expo mobile app | TypeScript, Apollo GraphQL, PostgreSQL, React, Expo |
-| [Energy Bill Lab](https://energybilllab.com) | 11 energy cost calculators and rate pages for all 50 U.S. states, updated daily from official EIA data | Next.js, NestJS, PostgreSQL, Drizzle, GitHub Actions |
+| [Energy Bill Lab](https://energybilllab.com) ([code](https://github.com/shingalajaynesh/EnergyBillLab)) | 11 energy cost calculators and rate pages for all 50 U.S. states, updated daily from official EIA data | Next.js, NestJS, PostgreSQL, Drizzle, GitHub Actions |
 | [FilingBy.com](https://www.filingby.com) | Portal for company, GST and trademark registration with online payments | React, Express, MongoDB, Clerk, Razorpay |
 | Brighterbee Results | Offline marks entry and live LED results for a state-level competition | Node.js, Express, ExcelJS |
 
@@ -57,10 +57,6 @@ TypeScript, JavaScript, SQL, PHP · React, Next.js, React Native (Expo), Tailwin
 
 <p>
   <img src="https://streak-stats.demolab.com/?user=shingalajaynesh&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak for shingalajaynesh" />
-</p>
-
-<p>
-  <img src="https://ghchart.rshah.org/2ea44f/shingalajaynesh" alt="GitHub contribution calendar for shingalajaynesh" width="100%" />
 </p>
 
 ---
