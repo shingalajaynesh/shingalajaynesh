@@ -1,10 +1,28 @@
+<p align="center">
+  <img src="banner.svg" alt="Jaynesh Shingala" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://wa.me/916354657811"><img src="https://img.shields.io/badge/WhatsApp-+91%2063546%2057811-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +91 63546 57811" /></a>
+  <a href="tel:+918320594829"><img src="https://img.shields.io/badge/Call-+91%2083205%2094829-0A66C2?style=for-the-badge&logo=phone&logoColor=white" alt="Call +91 83205 94829" /></a>
+  <br/>
+  <a href="mailto:shingala.jaynesh@gmail.com"><img src="https://img.shields.io/badge/Email-shingala.jaynesh@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/jaynesh-shingala-89812b261"><img src="https://img.shields.io/badge/LinkedIn-Jaynesh%20Shingala-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lead%20Software%20Engineer-Manas%20Life%20Coach-success?style=flat-square" alt="Lead Software Engineer at Manas Life Coach" />
+  <img src="https://img.shields.io/badge/Location-Surat,%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Surat, India" />
+  <img src="https://img.shields.io/badge/B.Tech%20IT-8.50%20CGPA-orange?style=flat-square" alt="B.Tech IT, 8.50 CGPA" />
+</p>
+
+---
+
 ## Hi, I'm Jaynesh.
 
 I build software for businesses that aren't software companies: a seminar organiser, a pregnancy-wellness brand, a CA firm, a kids' competition. Most of the time I'm the only developer, so I own all of it: the database, the payment webhooks, the WhatsApp messages, and the phone call when something breaks on event day.
 
 Right now I'm **Lead Software Engineer at Manas Life Coach**, where I built **[Ek Duje Ke Liye](https://www.ekdujekeliye.in)**. It has registered **9,700+ couples** for relationship seminars in Gujarat.
-
-Surat, India · [shingala.jaynesh@gmail.com](mailto:shingala.jaynesh@gmail.com) · [WhatsApp](https://wa.me/916354657811) · [LinkedIn](https://www.linkedin.com/in/jaynesh-shingala-89812b261)
 
 ---
 
@@ -49,7 +67,9 @@ Most of this code belongs to clients and is private. I'm happy to walk you throu
 
 ### What I use
 
-TypeScript, JavaScript, SQL, PHP · React, Next.js, React Native (Expo), Tailwind · Node.js, Express, NestJS, GraphQL, Laravel · PostgreSQL, MongoDB, MySQL · Git, GitHub Actions, Docker, Vercel
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,graphql,postgres,mongodb,mysql,php,laravel,tailwind,docker,githubactions,vercel,git&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, NestJS, GraphQL, PostgreSQL, MongoDB, MySQL, PHP, Laravel, Tailwind, Docker, GitHub Actions, Vercel, Git" />
+</p>
 
 ---
 
@@ -61,4 +81,4 @@ TypeScript, JavaScript, SQL, PHP · React, Next.js, React Native (Expo), Tailwin
 
 ---
 
-**Looking for:** a software engineering role on a product team where I keep owning features end to end and learn from engineers better than me. I also take on freelance builds. The fastest way to reach me is [WhatsApp](https://wa.me/916354657811).
+**Looking for:** a software engineering role on a product team where I keep owning features end to end and learn from engineers better than me. I also take on freelance builds. The fastest way to reach me is [WhatsApp +91 63546 57811](https://wa.me/916354657811) or a call on [+91 83205 94829](tel:+918320594829).
