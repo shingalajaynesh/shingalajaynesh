@@ -1,87 +1,68 @@
-<p align="center">
-  <img src="banner.svg" alt="Jaynesh Shingala Banner" width="100%" />
-</p>
+## Hi, I'm Jaynesh.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jaynesh-shingala-89812b261" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:shingala.jaynesh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  &nbsp;
-  <a href="https://wa.me/916354657811" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-</p>
+I build software for businesses that aren't software companies: a seminar organiser, a pregnancy-wellness brand, a CA firm, a kids' competition. Most of the time I'm the only developer, so I own all of it: the database, the payment webhooks, the WhatsApp messages, and the phone call when something breaks on event day.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Roles-success?style=flat-square" alt="Open to Software Engineering roles" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Location-Surat,%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/B.Tech%20IT-8.50%20CGPA-orange?style=flat-square" alt="B.Tech IT, 8.50 CGPA" />
-</p>
+Right now I'm **Lead Software Engineer at Manas Life Coach**, where I built **[Ek Duje Ke Liye](https://www.ekdujekeliye.in)**. It has registered **9,700+ couples** for relationship seminars in Gujarat.
+
+Surat, India · [shingala.jaynesh@gmail.com](mailto:shingala.jaynesh@gmail.com) · [WhatsApp](https://wa.me/916354657811) · [LinkedIn](https://www.linkedin.com/in/jaynesh-shingala-89812b261)
 
 ---
 
-## 👋 About me
+### Things real users taught me
 
-I'm a full stack developer in Surat. I build and run production systems for small businesses, usually alone, from the database and payments to deployment and support after launch.
+- **A payment webhook can arrive twice.** Every payment write in Ek Duje Ke Liye is now idempotent, and a ledger tracks every refund and pending due.
+- **Stadium Wi-Fi can't be trusted with 6,700 people at the gate.** So the scanner keeps an encrypted guest list on the device, checks signed QR passes offline, and syncs when the network comes back.
+- **Judges at a state-level competition have no internet either.** Brighterbee Results runs on one laptop and a Wi-Fi router. Phones save marks offline, and when two judges edit the same student, the app asks which value to keep.
+- **Not everyone reads English.** The Divine Garbhsanskar app ships in Gujarati, Hindi and English, with OTP login by mobile number.
+- **Messages fail.** WhatsApp broadcasts run at about 20 per second, back off on Meta's rate limits, and never send the same message twice.
 
-Right now I'm the **Lead Software Engineer at Manas Life Coach**, where I build **[Ek Duje Ke Liye](https://www.ekdujekeliye.in)**, a paid seminar platform with **9,700+ couples registered**.
+### How I work
 
-I mostly work in **TypeScript, React / Next.js, Node.js and PostgreSQL / MongoDB**.
-
----
-
-## 💼 Experience
-
-**Lead Software Engineer · Manas Life Coach** &nbsp; `Jun 2026 - Present` · Surat
-- Sole developer of [ekdujekeliye.in](https://www.ekdujekeliye.in): 9,700+ couples registered across 11+ events.
-- Razorpay checkout with server-side signature checks, signed webhooks and a payment ledger with refunds.
-- Signed QR passes and a gate scanner with an encrypted offline roster, so check-in works without Wi-Fi.
-- WhatsApp automation on the Meta Cloud API at ~20 msg/s with rate-limit backoff and idempotent sends.
-
-**Software Engineer · Yanolja Cloud Solution** &nbsp; `Apr 2024 - May 2026` · Full-time
-- PHP/Laravel and JavaScript features, REST APIs, third-party integrations and MySQL query tuning, in Agile sprints.
-
-**Software Engineer · i365 Digital Solutions** &nbsp; `Apr 2022 - Apr 2024` · Part-time
-- Node.js/Express APIs for iAccount365.in (accounting) and Budyuk Taxi: authentication, roles and validation.
+- I learn how the business runs before I choose a stack.
+- Backups, logs and refund paths come before new features.
+- I write things down: each bigger project has its own rule book, architecture decisions and a database restore guide, so the next developer isn't guessing.
 
 ---
 
-## 🚀 Projects
+### What I've built
 
-| Project | What it is | Stack |
+| Project | What it does | Built with |
 |---|---|---|
-| **[Ek Duje Ke Liye](https://www.ekdujekeliye.in)** | Event registration, payments, QR passes, gate scanner and WhatsApp center for couples seminars | Next.js, Express, MongoDB, Razorpay, Clerk, Cloudflare R2 |
-| **[Divine Garbhsanskar](https://www.thedivinegarbhsanskar.com)** | Pregnancy-wellness website; new GraphQL API, admin panel with TOTP 2FA, and an Expo app in 3 languages | TypeScript, Apollo GraphQL, PostgreSQL, Sequelize, React, Expo |
-| **[Energy Bill Lab](https://energybilllab.com)** | U.S. home-energy site: 11 calculators, 50 state rate pages, 172 static pages, daily EIA data sync | Next.js, NestJS, Fastify, PostgreSQL, Drizzle, Turborepo, GitHub Actions |
-| **[FilingBy.com](https://www.filingby.com)** | Client portal for company, GST and trademark registration with online payments | React, Express, MongoDB, Clerk, Razorpay |
-| **Brighterbee Results** | Offline results system for a state-level competition: phones enter marks on a local network, offline edits sync later | Node.js, Express, ExcelJS |
+| [Ek Duje Ke Liye](https://www.ekdujekeliye.in) | Registrations, Razorpay payments, signed QR passes, offline gate scanner, WhatsApp support inbox for couples seminars | Next.js, Express, MongoDB, Razorpay, Clerk, Cloudflare R2 |
+| [Divine Garbhsanskar](https://www.thedivinegarbhsanskar.com) | Wellness website, plus a GraphQL API, an admin panel with 2FA and an Expo mobile app | TypeScript, Apollo GraphQL, PostgreSQL, React, Expo |
+| [Energy Bill Lab](https://energybilllab.com) | 11 energy cost calculators and rate pages for all 50 U.S. states, updated daily from official EIA data | Next.js, NestJS, PostgreSQL, Drizzle, GitHub Actions |
+| [FilingBy.com](https://www.filingby.com) | Portal for company, GST and trademark registration with online payments | React, Express, MongoDB, Clerk, Razorpay |
+| Brighterbee Results | Offline marks entry and live LED results for a state-level competition | Node.js, Express, ExcelJS |
 
-Client websites: [manishvaghasiya.com](https://www.manishvaghasiya.com) · [amitdobariya.in](https://www.amitdobariya.in) · [nayafinnvision.com](https://nayafinnvision.com) · [siphonic-innovations.com](https://siphonic-innovations.com)
+Also: [manishvaghasiya.com](https://www.manishvaghasiya.com), [amitdobariya.in](https://www.amitdobariya.in), [nayafinnvision.com](https://nayafinnvision.com), [siphonic-innovations.com](https://siphonic-innovations.com).
 
-> Most client code is private. Happy to walk through any of it in an interview.
+Most of this code belongs to clients and is private. I'm happy to walk you through any of it on a call.
 
 ---
 
-## 🛠️ Tech stack
+### Where I've worked
 
-**Languages:** JavaScript, TypeScript, SQL, PHP<br/>
-**Frontend:** React, Next.js, React Native (Expo), Tailwind CSS, Ant Design<br/>
-**Backend:** Node.js, Express, NestJS, Fastify, GraphQL (Apollo Server), REST, Laravel<br/>
-**Databases:** PostgreSQL, MongoDB, MySQL · Sequelize, Drizzle, Mongoose, Prisma<br/>
-**Tools:** Git, GitHub Actions, Docker, Vercel, Cloudflare R2, Vitest, Razorpay, Clerk
+- **Lead Software Engineer**, Manas Life Coach · Jun 2026 to now
+- **Software Engineer**, Yanolja Cloud Solution · Apr 2024 to May 2026 (PHP, Laravel, MySQL)
+- **Software Engineer, part-time**, i365 Digital Solutions · Apr 2022 to Apr 2024 (Node.js APIs for iAccount365.in and Budyuk Taxi)
+- **B.Tech, Information Technology**, Sarvajanik College of Engineering & Technology · 2022 to 2026 · CGPA 8.50
+
+### What I use
+
+TypeScript, JavaScript, SQL, PHP · React, Next.js, React Native (Expo), Tailwind · Node.js, Express, NestJS, GraphQL, Laravel · PostgreSQL, MongoDB, MySQL · Git, GitHub Actions, Docker, Vercel
+
+---
+
+### How often I ship
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,graphql,postgres,mongodb,mysql,php,laravel,tailwind,docker,githubactions,vercel,git" alt="Tech stack icons" />
+  <img src="https://streak-stats.demolab.com/?user=shingalajaynesh&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak for shingalajaynesh" />
+</p>
+
+<p>
+  <img src="https://ghchart.rshah.org/2ea44f/shingalajaynesh" alt="GitHub contribution calendar for shingalajaynesh" width="100%" />
 </p>
 
 ---
 
-## 🎓 Education
-
-**B.Tech, Information Technology**, Sarvajanik College of Engineering & Technology, Surat &nbsp; `2022 - 2026` · CGPA 8.50 / 10
-
----
-
-## 📫 Contact
-
-📧 [shingala.jaynesh@gmail.com](mailto:shingala.jaynesh@gmail.com) &nbsp;·&nbsp; 📞 +91 83205 94829 &nbsp;·&nbsp; 💬 [WhatsApp +91 63546 57811](https://wa.me/916354657811) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/jaynesh-shingala-89812b261)
+**Looking for:** a software engineering role on a product team where I keep owning features end to end and learn from engineers better than me. I also take on freelance builds. The fastest way to reach me is [WhatsApp](https://wa.me/916354657811).
