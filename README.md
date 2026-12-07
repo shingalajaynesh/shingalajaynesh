@@ -1,84 +1,122 @@
 <p align="center">
-  <img src="banner.svg" alt="Jaynesh Shingala" width="100%" />
+  <img src="assets/header.svg" alt="Jaynesh Shingala: I build the software small businesses run on. 9,700+ couples registered, 8 live products, 4 years of production code." width="100%" />
 </p>
 
 <p align="center">
   <a href="https://wa.me/916354657811"><img src="https://img.shields.io/badge/WhatsApp-+91%2063546%2057811-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +91 63546 57811" /></a>
-  <a href="tel:+918320594829"><img src="https://img.shields.io/badge/Call-+91%2083205%2094829-0A66C2?style=for-the-badge&logo=phone&logoColor=white" alt="Call +91 83205 94829" /></a>
-  <br/>
-  <a href="mailto:shingala.jaynesh@gmail.com"><img src="https://img.shields.io/badge/Email-shingala.jaynesh@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/jaynesh-shingala-89812b261"><img src="https://img.shields.io/badge/LinkedIn-Jaynesh%20Shingala-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="tel:+918320594829"><img src="https://img.shields.io/badge/Call-+91%2083205%2094829-1f6feb?style=for-the-badge&logo=phone&logoColor=white" alt="Call +91 83205 94829" /></a>
+  <a href="mailto:shingala.jaynesh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email shingala.jaynesh@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/jaynesh-shingala-89812b261"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Lead%20Software%20Engineer-Manas%20Life%20Coach-success?style=flat-square" alt="Lead Software Engineer at Manas Life Coach" />
-  <img src="https://img.shields.io/badge/Location-Surat,%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Surat, India" />
-  <img src="https://img.shields.io/badge/B.Tech%20IT-8.50%20CGPA-orange?style=flat-square" alt="B.Tech IT, 8.50 CGPA" />
-</p>
+<br/>
 
----
+**If you're a founder:** I take an idea to a live product with payments, logins, WhatsApp messages and an admin panel your team can actually use, and I stay around after launch.
 
-## Hi, I'm Jaynesh.
+**If you're hiring:** four years of production code (two full-time at Yanolja, two part-time at i365), and right now I'm the lead and only engineer on a platform with 9,700+ registered couples.
 
-I build software for businesses that aren't software companies: a seminar organiser, a pregnancy-wellness brand, a CA firm, a kids' competition. Most of the time I'm the only developer, so I own all of it: the database, the payment webhooks, the WhatsApp messages, and the phone call when something breaks on event day.
+<br/>
 
-Right now I'm **Lead Software Engineer at Manas Life Coach**, where I built **[Ek Duje Ke Liye](https://www.ekdujekeliye.in)**. It has registered **9,700+ couples** for relationship seminars in Gujarat.
+## Ek Duje Ke Liye
 
----
+<a href="https://www.ekdujekeliye.in"><img src="assets/ekdujekeliye.jpg" alt="Ek Duje Ke Liye home page" width="100%" /></a>
 
-### Things real users taught me
+A relationship-seminar series for couples in Gujarat, led by Manish Vaghasiya. I built and run the whole system: from the first registration to the moment a couple's pass is scanned at the gate.
 
-- **A payment webhook can arrive twice.** Every payment write in Ek Duje Ke Liye is now idempotent, and a ledger tracks every refund and pending due.
-- **Stadium Wi-Fi can't be trusted with 6,700 people at the gate.** So the scanner keeps an encrypted guest list on the device, checks signed QR passes offline, and syncs when the network comes back.
-- **Judges at a state-level competition have no internet either.** Brighterbee Results runs on one laptop and a Wi-Fi router. Phones save marks offline, and when two judges edit the same student, the app asks which value to keep.
-- **Not everyone reads English.** The Divine Garbhsanskar app ships in Gujarati, Hindi and English, with OTP login by mobile number.
-- **Messages fail.** WhatsApp broadcasts run at about 20 per second, back off on Meta's rate limits, and never send the same message twice.
+- **9,700+ couples registered** across 11+ seminars, plus a stadium event planned for 3,350 couples across 5 paid tiers.
+- **Razorpay** checkout, signed webhooks and a payment ledger, so a webhook that arrives twice never creates two passes.
+- **Signed QR passes** and a gate scanner that keeps an encrypted guest list on the phone, so check-in keeps working when stadium Wi-Fi doesn't.
+- **WhatsApp on the Meta Cloud API:** confirmations, reminders, a two-way support inbox and broadcasts at about 20 messages a second, with backoff on rate limits.
 
-### How I work
+`Next.js` `Express` `MongoDB` `Razorpay` `Clerk` `Meta WhatsApp Cloud API` `Cloudflare R2` &nbsp;·&nbsp; [ekdujekeliye.in](https://www.ekdujekeliye.in)
 
-- I learn how the business runs before I choose a stack.
-- Backups, logs and refund paths come before new features.
-- I write things down: each bigger project has its own rule book, architecture decisions and a database restore guide, so the next developer isn't guessing.
+<br/>
 
----
+## More things I've shipped
 
-### What I've built
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.thedivinegarbhsanskar.com"><img src="assets/divine.jpg" alt="Divine Garbhsanskar website" /></a>
+      <h3>Divine Garbhsanskar</h3>
+      Pregnancy-wellness brand. Live website, and now a GraphQL API, an admin panel with authenticator 2FA, and an Expo app for mothers in Gujarati, Hindi and English.
+      <br/><br/><code>TypeScript</code> <code>Apollo GraphQL</code> <code>PostgreSQL</code> <code>Expo</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://energybilllab.com"><img src="assets/energybilllab.jpg" alt="Energy Bill Lab website" /></a>
+      <h3>Energy Bill Lab</h3>
+      U.S. home-energy site: 11 cost calculators and rate pages for all 50 states, refreshed daily from official EIA data by a GitHub Actions job. <a href="https://github.com/shingalajaynesh/EnergyBillLab">Source code</a>.
+      <br/><br/><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Drizzle</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.filingby.com"><img src="assets/filingby.jpg" alt="FilingBy.com website" /></a>
+      <h3>FilingBy.com</h3>
+      Portal for company, GST and trademark registration, with Clerk logins, Razorpay payments, a client dashboard and an admin panel.
+      <br/><br/><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Razorpay</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.manishvaghasiya.com"><img src="assets/manishvaghasiya.jpg" alt="Manish Vaghasiya website" /></a>
+      <h3>manishvaghasiya.com</h3>
+      Site for a Gujarati life coach in Gujarati, Hindi and English, with an e-book store.
+      <br/><br/><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Razorpay</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.amitdobariya.in"><img src="assets/amitdobariya.jpg" alt="Amit Dobariya website" /></a>
+      <h3>amitdobariya.in</h3>
+      Booking site for a motivational speaker and event host, with WhatsApp enquiries built in.
+      <br/><br/><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nayafinnvision.com"><img src="assets/nayafinnvision.jpg" alt="Naya Finnvision website" /></a>
+      <h3>nayafinnvision.com</h3>
+      Website for an MSME and retail finance consultancy in Surat.
+      <br/><br/><code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Ek Duje Ke Liye](https://www.ekdujekeliye.in) | Registrations, Razorpay payments, signed QR passes, offline gate scanner, WhatsApp support inbox for couples seminars | Next.js, Express, MongoDB, Razorpay, Clerk, Cloudflare R2 |
-| [Divine Garbhsanskar](https://www.thedivinegarbhsanskar.com) | Wellness website, plus a GraphQL API, an admin panel with 2FA and an Expo mobile app | TypeScript, Apollo GraphQL, PostgreSQL, React, Expo |
-| [Energy Bill Lab](https://energybilllab.com) ([code](https://github.com/shingalajaynesh/EnergyBillLab)) | 11 energy cost calculators and rate pages for all 50 U.S. states, updated daily from official EIA data | Next.js, NestJS, PostgreSQL, Drizzle, GitHub Actions |
-| [FilingBy.com](https://www.filingby.com) | Portal for company, GST and trademark registration with online payments | React, Express, MongoDB, Clerk, Razorpay |
-| Brighterbee Results | Offline marks entry and live LED results for a state-level competition | Node.js, Express, ExcelJS |
-
-Also: [manishvaghasiya.com](https://www.manishvaghasiya.com), [amitdobariya.in](https://www.amitdobariya.in), [nayafinnvision.com](https://nayafinnvision.com), [siphonic-innovations.com](https://siphonic-innovations.com).
+Also: **[Siphonic Innovations](https://siphonic-innovations.com)** (roof-drainage engineering firm) and **Brighterbee Results**, an offline marks-and-results system for a state-level kids' competition that runs on one laptop and a Wi-Fi router.
 
 Most of this code belongs to clients and is private. I'm happy to walk you through any of it on a call.
 
+<br/>
+
+## Things real users taught me
+
+- **Webhooks arrive twice.** So every payment write is idempotent.
+- **Stadium Wi-Fi fails.** So the gate scanner works offline and syncs later.
+- **Judges at a competition don't have internet either.** So Brighterbee runs on a laptop, and when two phones edit the same student's marks, it asks which one to keep.
+- **Not everyone reads English.** So Ek Duje Ke Liye speaks Gujarati, and the Divine app and manishvaghasiya.com support Hindi as well.
+- **The next developer shouldn't have to guess.** So my bigger projects have their own rule book, architecture decisions and a database restore guide.
+
+<br/>
+
+## Where I've worked
+
+| Role | Company | When |
+|---|---|---|
+| **Lead Software Engineer** | Manas Life Coach | Jun 2026 to now |
+| Software Engineer, full-time | Yanolja Cloud Solution (PHP, Laravel, MySQL) | Apr 2024 to May 2026 |
+| Software Engineer, part-time | i365 Digital Solutions (Node.js APIs for iAccount365.in and Budyuk Taxi) | Apr 2022 to Apr 2024 |
+| B.Tech, Information Technology | Sarvajanik College of Engineering & Technology, CGPA 8.50 | 2022 to 2026 |
+
+## What I build with
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,graphql,postgres,mongodb,mysql,php,laravel,tailwind,docker,githubactions,vercel,git&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, NestJS, GraphQL, PostgreSQL, MongoDB, MySQL, PHP, Laravel, Tailwind, Docker, GitHub Actions, Vercel, Git" />
+
+## How often I ship
+
+<img src="https://streak-stats.demolab.com/?user=shingalajaynesh&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak for shingalajaynesh" />
+
+<br/>
+
 ---
 
-### Where I've worked
-
-- **Lead Software Engineer**, Manas Life Coach · Jun 2026 to now
-- **Software Engineer**, Yanolja Cloud Solution · Apr 2024 to May 2026 (PHP, Laravel, MySQL)
-- **Software Engineer, part-time**, i365 Digital Solutions · Apr 2022 to Apr 2024 (Node.js APIs for iAccount365.in and Budyuk Taxi)
-- **B.Tech, Information Technology**, Sarvajanik College of Engineering & Technology · 2022 to 2026 · CGPA 8.50
-
-### What I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,graphql,postgres,mongodb,mysql,php,laravel,tailwind,docker,githubactions,vercel,git&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, NestJS, GraphQL, PostgreSQL, MongoDB, MySQL, PHP, Laravel, Tailwind, Docker, GitHub Actions, Vercel, Git" />
+<p align="center">
+  <b>Have something to build, or a role to fill?</b><br/>
+  WhatsApp <a href="https://wa.me/916354657811">+91 63546 57811</a> &nbsp;·&nbsp; Call <a href="tel:+918320594829">+91 83205 94829</a> &nbsp;·&nbsp; <a href="mailto:shingala.jaynesh@gmail.com">shingala.jaynesh@gmail.com</a>
 </p>
-
----
-
-### How often I ship
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=shingalajaynesh&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak for shingalajaynesh" />
-</p>
-
----
-
-**Looking for:** a software engineering role on a product team where I keep owning features end to end and learn from engineers better than me. I also take on freelance builds. The fastest way to reach me is [WhatsApp +91 63546 57811](https://wa.me/916354657811) or a call on [+91 83205 94829](tel:+918320594829).
