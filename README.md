@@ -57,20 +57,6 @@ A relationship-seminar series for couples in Gujarat, led by Manish Vaghasiya. I
       <br/><br/><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Razorpay</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.manishvaghasiya.com"><img src="assets/manishvaghasiya.jpg" alt="Manish Vaghasiya website" /></a>
-      <h3>manishvaghasiya.com</h3>
-      Site for a Gujarati life coach in Gujarati, Hindi and English, with an e-book store.
-      <br/><br/><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Razorpay</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.amitdobariya.in"><img src="assets/amitdobariya.jpg" alt="Amit Dobariya website" /></a>
-      <h3>amitdobariya.in</h3>
-      Booking site for a motivational speaker and event host, with WhatsApp enquiries built in.
-      <br/><br/><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://nayafinnvision.com"><img src="assets/nayafinnvision.jpg" alt="Naya Finnvision website" /></a>
       <h3>nayafinnvision.com</h3>
       Website for an MSME and retail finance consultancy in Surat.
@@ -90,7 +76,7 @@ Most of this code belongs to clients and is private. I'm happy to walk you throu
 - **Webhooks arrive twice.** So every payment write is idempotent.
 - **Stadium Wi-Fi fails.** So the gate scanner works offline and syncs later.
 - **Judges at a competition don't have internet either.** So Brighterbee runs on a laptop, and when two phones edit the same student's marks, it asks which one to keep.
-- **Not everyone reads English.** So Ek Duje Ke Liye speaks Gujarati, and the Divine app and manishvaghasiya.com support Hindi as well.
+- **Not everyone reads English.** So Ek Duje Ke Liye speaks Gujarati, and the Divine app supports Hindi as well.
 - **The next developer shouldn't have to guess.** So my bigger projects have their own rule book, architecture decisions and a database restore guide.
 
 <br/>
